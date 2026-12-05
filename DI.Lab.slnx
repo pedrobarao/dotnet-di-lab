@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DI.Lab.Api/DI.Lab.Api.csproj" />
+    <Project Path="src/DI.Lab.Core/DI.Lab.Core.csproj" />
+    <Project Path="src/DI.Lab.Infra/DI.Lab.Infra.csproj" />
+  </Folder>
+</Solution>

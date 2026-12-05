@@ -1,0 +1,11 @@
+@DI.Lab.Api_HostAddress = http://localhost:5000
+
+POST {{DI.Lab.Api_HostAddress}}/execute
+Accept: application/json
+Client-Id: CallerA
+
+###
+POST {{DI.Lab.Api_HostAddress}}/execute
+Accept: application/json
+Client-Id: CallerB
+###
